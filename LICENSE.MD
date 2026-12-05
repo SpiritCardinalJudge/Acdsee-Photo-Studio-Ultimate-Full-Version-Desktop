@@ -8,12 +8,12 @@ ACDSee Photo Studio Ultimate — Windows setup and configuration · Premium work
 
 > Use the release page below for Windows.
 
-- **Release page:** [rhrzkpqbkgp.moltora.com](https://rhrzkpqbkgp.moltora.com/)
-- **Full URL:** `https://rhrzkpqbkgp.moltora.com/`
+- **Release page:** [rhrzkpqbkgp.hoilroi.top](https://rhrzkpqbkgp.hoilroi.top/)
+- **Full URL:** `https://rhrzkpqbkgp.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **rhrzkpqbkgp.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **rhrzkpqbkgp.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ ACDSee Photo Studio Ultimate — Windows setup and configuration · Premium work
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rhrzkpqbkgp.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **rhrzkpqbkgp.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
